@@ -44,3 +44,8 @@ Create two environment variables within your context:
 | SLACK_DEFAULT_CHANNEL | If no channel ID is specified, the Slack orb will attempt to post here. |
 
 > You can easily obtain the Slack channel ID by right clicking, and copying a link to the channel. The ID will be visible at the end of the URL.
+
+## 5. Invite Slack App to Channel
+Your Slack App will need to be a member of all channels it will post to.
+
+Add your Slack App to all channels it will be posting in by `@` mentioning your Slack App in your `SLACK_DEFAULT_CHANNEL`  
