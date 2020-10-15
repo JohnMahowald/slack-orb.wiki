@@ -49,3 +49,5 @@ Create two environment variables within your context:
 Your Slack App will need to be a member of all channels it will post to.
 
 Add your Slack App to all channels it will be posting in by `@` mentioning your Slack App in your `SLACK_DEFAULT_CHANNEL`  
+
+![Adding Slack App to Channel](https://user-images.githubusercontent.com/4701587/96192385-c7b3e300-0efa-11eb-88dd-dd3b99d8a5ca.png)
